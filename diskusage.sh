@@ -123,7 +123,7 @@ fi
 
 # ---------------------------------------------------------------------------
 section "Top $TOP_N largest directories (depth-limited scan of /)"
-du -x -d 4 / 2>/dev/null | sort -rh | head -n "$TOP_N" | awk '{printf "  %-8s %s\n", $1, $2}'
+du -x -h -d 4 / 2>/dev/null | sort -rh | head -n "$TOP_N" | awk '{printf "  %-8s %s\n", $1, $2}'
 
 # ---------------------------------------------------------------------------
 section "Top $TOP_N largest individual files"
